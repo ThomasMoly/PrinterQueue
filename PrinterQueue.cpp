@@ -1,5 +1,5 @@
 
-#include "PrintQueue.h"
+#include "PrinterQueue.h"
 #include <iostream>
 
 void PrintQueue::addJob(const std::string& name, int pages)
